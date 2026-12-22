@@ -11,7 +11,7 @@ pbr==5.4.3
 six==1.12.0
 SQLAlchemy==1.3.8
 sqlalchemy-migrate==0.12.0
-sqlparse==0.3.0
+sqlparse==0.6.1
 Tempita==0.5.2
 Werkzeug==0.15.6
 WTForms==2.2.1
